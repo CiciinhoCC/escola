@@ -1,0 +1,99 @@
+/* Importa a fonte Chakra Petch do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+/* Estiliza o corpo da página */
+body {
+    font-family: "Chakra Petch", sans-serif;
+    background-color: rgb(70, 37, 37);
+    background: url("./img/jesus.jpg");
+    /* background-repeat: no-repeat; */
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    h1 {
+        font-size: 2.5rem;
+        color: #000000;
+        text-align: center;
+        letter-spacing: 0.4rem;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 3rem;
+
+        input {
+            width: 30rem;
+            border: none;
+            padding: 1rem;
+            border-radius: 1.5rem;
+            margin-bottom: 1rem;
+            color: #45474B;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 0.8rem 1.2rem;
+            border: none;
+            border-radius: 1.5rem;
+            background-color: #30475E;
+            color: #F5F7F8;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+    }
+
+    #resultados-pesquisa {
+        width: 60vw;
+        height: 46vh;
+        overflow-y: auto;
+        margin-top: 1rem;
+        padding: 1rem;
+        border-radius: 0.6rem;
+
+        .item-resultado {
+            /* background: #383837a1; */
+            background: #fff;
+            border-radius: 0.6rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 80%;
+
+            img {
+                float: left;
+                border: transparent thin solid;
+                padding: 5px;
+                margin: 0px 10px 10px 0;
+                width: 200px;
+            }
+
+            a {
+                text-decoration: none;
+                /* color: #7894b0; */
+                font-size: 1.5rem;
+                color: #222831;
+                font-weight: bold;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            p {
+                color: #222831;
+                margin: 0.5rem 0;
+            }
+        }
+    }
+}

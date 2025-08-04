@@ -1,0 +1,49 @@
+body {
+    display: inline-block;
+    padding: 0;
+}
+
+.sidebar{
+    height: 100%;
+    overflow-y: scroll;
+    background-color: aquamarine;
+
+
+    .header{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .pfpmedia{
+            display: flex;
+            flex-direction: row;
+
+            .pfp{
+                width: 150px;
+                height: 150px;
+                border-radius: 150px;
+                margin: 10px;
+            }
+            .media{
+                display: flex;
+                flex-direction: column;
+                margin: 10px;
+
+                .mediaitem{
+                    background-color: blue;
+                    display: flex;
+                    margin: 3px;
+                    padding: 5px;
+                    border-radius: 3px;
+
+                    a img {
+                        width: 30px;
+                        height: 30px;
+                        border-radius: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+}

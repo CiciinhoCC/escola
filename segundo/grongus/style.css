@@ -1,0 +1,67 @@
+body {
+    overflow: scroll;
+
+    #galeria {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        padding: 10px;
+        margin: 10px;
+
+        .imagem {
+            padding: 10px;
+            margin: 10px;
+
+            h1 {
+                text-align: center;
+            }
+
+            img {
+                width: 30vw;
+            }
+        }
+    }
+
+    #infobox {
+        z-index: 99;
+        display: none;
+        position: fixed;
+        margin: auto;
+        padding: 25px;
+
+        max-width: 80vw;
+        min-width: max-content;
+        height: 90vh;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        background-color: blue;
+        border-radius: 10px;
+
+
+        justify-content: space-around;
+
+        .infoimg {
+            margin: 10px;
+
+            img {
+                width: 40vw;
+            }
+        }
+
+        .info {
+            margin: 10px;
+
+            #texto {
+                overflow-y: scroll;
+                text-align: justify;
+
+                max-width: 40vw;
+            }
+        }
+    }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="#" method="get">
+        <h1>Mandar uma Mensagem</h1>
+        <label for="nome">Nome: </label>
+        <input type="text" name="nome" id="nome">
+
+        <label for="email">E-mail: </label>
+        <input type="text" name="email" id="email">
+
+        <label for="telefone">Telefone: </label>
+        <input type="text" name="telefone" id="telefone" min="12">
+
+        <label for="assunto">Assunto: </label>
+        <select name="assunto" id="assunto">
+            <option value="duvida">Dúvida</option>
+            <option value="sugestao">Sugestão</option>
+            <option value="reclama">Reclamação</option>
+        </select>
+
+        <label for="msg">Mensagem: </label>
+        <textarea name="msg" id="msg"></textarea>
+
+        <label for="arquivo">Anexar um Arquivo: </label>
+        <input type="file" name="arquivo" id="arquivo">
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+
+</html>

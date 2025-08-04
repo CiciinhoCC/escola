@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nota1 = Number(prompt("nota 1:"));
+        let nota2 = Number(prompt("nota 2:"));
+        let media = (nota1+nota2)/2;
+        let resultado;
+
+        switch(true){
+            case (media < 2): resultado = "SUPER F"; break;
+            case (media < 4): resultado = "F"; break;
+            case (media < 6): resultado = "D"; break;
+            case (media < 7): resultado = "C"; break;
+            case (media < 9): resultado = "B"; break;
+            case (media <= 10): resultado = "A"; break;
+            default: resultado = "EXECUÇÃO"; break;
+        }
+
+        alert(resultado);
+    </script>
+</body>
+</html>

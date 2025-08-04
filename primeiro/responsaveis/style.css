@@ -1,0 +1,30 @@
+.bigboy {
+    display: flex;
+    flex-direction: row;
+}
+div {
+    margin: 1cm;
+}
+h1, h2, p {
+    color: blue;
+    background-color: yellow;
+    align-self: center;
+    text-align: center;
+}
+p {
+    padding: 10px;
+    text-align: justify;
+}
+body {
+    background-image: url("imagens/jesus\ meu\ coração\ é\ teu.jpg");
+    background-color: aliceblue;
+}
+#margin {
+    margin: 1cm;
+}
+.texto-grande {
+    font-size: larger;
+}
+.centro {
+    justify-content: center;
+}

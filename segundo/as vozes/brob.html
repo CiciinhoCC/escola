@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let gente = Number(prompt("quanta gente tem"));
+        let nome, nota1, nota2, media, resultado;
+        let boletim = ""
+
+        for (i = 1; i <= gente; i++) {
+            nome = prompt("nome: ")
+            nota1 = Number(prompt("nota 1:"));
+            nota2 = Number(prompt("nota 2:"));
+            media = (nota1 + nota2) / 2;
+
+            switch (true) {
+                case (media < 0): resultado = "EXECUÇÃO"; break;
+                case (media < 2 && media >= 0): resultado = "SUPER F"; break;
+                case (media < 4): resultado = "F"; break;
+                case (media < 6): resultado = "D"; break;
+                case (media < 7): resultado = "C"; break;
+                case (media < 9): resultado = "B"; break;
+                case (media <= 10): resultado = "A"; break;
+                case (media > 10): resultado = "caralho"; break;
+                
+            }
+
+            boletim += `${nome}: ${resultado} (${media}) \n`;
+        }
+
+        alert(boletim);
+    </script>
+</body>
+
+</html>
